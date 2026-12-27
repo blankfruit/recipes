@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Banana Choc Chip Protein Muffins</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+<main class="page">
+<a class="back" href="./">&larr; All recipes</a>
+<article class="card">
+  <header class="header">
+    <div class="tag">Oat flour &middot; v6 &middot; 27 Dec 2026</div>
+    <h1>Banana Choc Chip Protein Muffins</h1>
+    <p class="desc">Strong banana flavour. Oat flour base. Switch between 2 and 3 bananas.</p>
+  </header>
+
+  <div class="toggle-wrap">
+    <span class="toggle-label" id="bananas">Bananas</span>
+    <div class="toggle-btn-group" role="group" aria-labelledby="bananas">
+      <button class="toggle-btn" type="button" data-v="2" aria-pressed="false">2</button>
+      <button class="toggle-btn" type="button" data-v="3" aria-pressed="true">3</button>
+    </div>
+    <span class="toggle-note" data-k="note">Stronger banana</span>
+  </div>
+
+  <div class="meta">
+    <div class="meta-item"><span class="meta-label">Makes</span><span class="meta-value">9 muffins</span></div>
+    <div class="meta-item"><span class="meta-label">Bake</span><span class="meta-value">30 min</span></div>
+    <div class="meta-item"><span class="meta-label">Temp</span><span class="meta-value">170&deg;C</span></div>
+    <div class="meta-item"><span class="meta-label">Per muffin</span><span class="meta-value" data-k="kcal">~150 kcal</span></div>
+  </div>
+
+  <section class="section">
+    <h2>Ingredients</h2>
+    <h3>Dry</h3>
+    <ul class="ingredients">
+      <li><span class="amount" data-k="flour">130 g</span>oat flour</li>
+      <li><span class="amount">30 g</span>protein powder</li>
+      <li><span class="amount">70 g</span>allulose</li>
+      <li><span class="amount">1/4 tsp</span>cinnamon</li>
+      <li><span class="amount">1 tsp</span>baking powder</li>
+      <li><span class="amount">1/4 tsp</span>baking soda</li>
+      <li><span class="amount">1/4 tsp</span>cream of tartar</li>
+      <li><span class="amount">1/4 tsp</span>salt</li>
+    </ul>
+    <h3>Wet</h3>
+    <ul class="ingredients">
+      <li><span class="amount" data-k="banana">3</span>ripe bananas, mashed</li>
+      <li><span class="amount">2</span>large eggs</li>
+      <li><span class="amount" data-k="yogurt">2 tbsp</span>greek yogurt</li>
+      <li><span class="amount">1 tsp</span>vanilla essence</li>
+      <li><span class="amount">1/2 tsp</span>banana flavour</li>
+    </ul>
+    <h3>Fold in + topping</h3>
+    <ul class="ingredients">
+      <li><span class="amount">50 g</span>dark choc chips</li>
+      <li><span class="amount">pinch</span>sea salt, for topping</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>Method</h2>
+    <ol class="steps">
+      <li><strong>Preheat</strong>Heat oven to 170&deg;C. Line a muffin tin with 9 paper liners or grease well.</li>
+      <li><strong>Dry ingredients</strong>Whisk together oat flour, protein powder, allulose, cinnamon, baking powder, baking soda, cream of tartar, and salt in a large bowl.</li>
+      <li><strong>Wet ingredients</strong>In a separate bowl, mash <span data-k="mash">all three</span> bananas well, then mix in eggs, greek yogurt, vanilla essence, and banana flavour.</li>
+      <li><strong>Combine</strong>Pour wet into dry and stir until just combined. Fold in the choc chips. Let batter sit 2 minutes, as oat flour thickens while it rests.</li>
+      <li><strong>Fill and top</strong>Divide evenly across the 9 cups, filling about 3/4 full. Sprinkle a small pinch of sea salt on top of each.</li>
+      <li><strong>Bake</strong>Bake at 170&deg;C for 30 minutes. A toothpick should come out clean (a little melted chocolate is fine).</li>
+      <li><strong>Cool</strong>Rest in the tin for 5 minutes, then transfer to a rack. Oat flour muffins are softer when warm and firm up as they cool.</li>
+    </ol>
+  </section>
+
+  <section class="section">
+    <h2>Nutrition per muffin</h2>
+    <table class="nutrition">
+      <tr><th scope="row">Calories</th><td data-k="kcal">~150 kcal</td></tr>
+      <tr><th scope="row">Protein</th><td>~7 g</td></tr>
+      <tr><th scope="row">Fat</th><td data-k="fat">~4 g</td></tr>
+      <tr><th scope="row">Total carbs</th><td data-k="carb">~21 g</td></tr>
+      <tr class="sub"><th scope="row">of which fibre</th><td>~2 g</td></tr>
+      <tr class="sub"><th scope="row">of which allulose</th><td>~8 g</td></tr>
+      <tr><th scope="row">Net carbs</th><td data-k="net">~11 g</td></tr>
+    </table>
+    <p class="small">Net carbs exclude fibre and allulose, which are not metabolised. Based on standard oat flour. Estimates only; varies by brand.</p>
+  </section>
+
+  <section class="section">
+    <p class="tips"><strong>Tips</strong>Use ripe bananas for best sweetness and moisture, the riper the better. The high allulose adds sweetness without spiking blood sugar. Don't skip the sea salt on top. Let the batter rest 2 minutes before filling cups. Store airtight for up to 3 days, or freeze individually for up to a month.</p>
+  </section>
+</article>
+</main>
+<script>
+const versions = {
+  2: { flour: '120 g', banana: '2', yogurt: '3 tbsp', mash: 'both', note: 'Balanced version', kcal: '~140 kcal', fat: '~3 g', carb: '~18 g', net: '~8 g' },
+  3: { flour: '130 g', banana: '3', yogurt: '2 tbsp', mash: 'all three', note: 'Stronger banana', kcal: '~150 kcal', fat: '~4 g', carb: '~21 g', net: '~11 g' }
+};
+const buttons = document.querySelectorAll('.toggle-btn');
+buttons.forEach(b => b.addEventListener('click', () => {
+  const d = versions[b.dataset.v];
+  document.querySelectorAll('[data-k]').forEach(el => { el.textContent = d[el.dataset.k]; });
+  buttons.forEach(x => x.setAttribute('aria-pressed', x === b));
+}));
+</script>
+</body>
+</html>
