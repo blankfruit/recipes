@@ -62,8 +62,12 @@ h3 { font-size: 11px; font-weight: 600; letter-spacing: .07em; color: #94733F; t
 
 /* Home page */
 .home h1 { color: #3D2E1C; font-size: 34px; margin: 12px 0 20px; }
-.recipe-link { display: block; background: #fff; border-left: 4px solid #3D2E1C; border-radius: 4px; padding: 20px 22px; margin-bottom: 14px; text-decoration: none; }
+.recipe-link { display: block; background: #F3E6C4; border-radius: 16px; padding: 20px 22px; margin-bottom: 14px; text-decoration: none; }
 .recipe-link h2 { font: 500 21px/1.25 'Gabarito', system-ui, sans-serif; letter-spacing: .02em; text-transform: none; color: #3D2E1C; margin-bottom: 6px; }
-.recipe-link p { font-size: 14px; line-height: 1.5; color: #66796B; }
+.recipe-link p { font-size: 14px; line-height: 1.5; color: #5C4A2C; }
+/* Tints repeat every four recipes, so new ones get a colour on their own */
+.recipe-link:nth-of-type(4n+2) { background: #EFD9C7; }
+.recipe-link:nth-of-type(4n+3) { background: #DCE7D3; }
+.recipe-link:nth-of-type(4n) { background: #D9E4E8; }
 a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid #A07C4A; outline-offset: 2px; }
 @media (max-width: 400px) { .header, .toggle-wrap, .meta, .section, .changelog summary, .changelog dl { padding-left: 20px; padding-right: 20px; } }
