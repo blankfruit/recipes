@@ -4,7 +4,7 @@
 body { font-family: 'Inter', system-ui, sans-serif; background: #F6F8F3; color: #1A1A1A; padding: 24px 16px 48px; }
 .page { max-width: 440px; margin: 0 auto; }
 .back { display: inline-block; padding: 8px 0 14px; font-size: 14px; font-weight: 500; color: #7A6A50; text-decoration: none; }
-.card { background: #fff; border-radius: 4px; overflow: hidden; }
+.card { background: #fff; border-radius: 16px; overflow: hidden; }
 .header { background: #3D2E1C; padding: 28px 28px 24px; }
 .tag { font-size: 11px; font-weight: 600; letter-spacing: .08em; color: #C4A97F; text-transform: uppercase; margin-bottom: 10px; }
 h1 { font-family: 'Gabarito', system-ui, sans-serif; font-weight: 500; letter-spacing: .02em; font-size: 27px; line-height: 1.2; color: #fff; margin-bottom: 10px; }
@@ -14,7 +14,7 @@ h1:last-child { margin-bottom: 0; }
 /* Banana switch */
 .toggle-wrap { padding: 14px 28px; background: #FAF7F3; border-bottom: 1px solid #EEF1EC; display: flex; align-items: center; gap: 12px; }
 .toggle-label { font-size: 13px; font-weight: 600; color: #7A6A50; }
-.toggle-btn-group { display: flex; border: 1px solid #D9CDB8; border-radius: 4px; overflow: hidden; }
+.toggle-btn-group { display: flex; border: 1px solid #D9CDB8; border-radius: 10px; overflow: hidden; }
 .toggle-btn { min-width: 46px; min-height: 40px; font: 600 15px 'Inter', system-ui, sans-serif; background: #fff; border: 0; cursor: pointer; color: #7A6A50; }
 .toggle-btn:first-child { border-right: 1px solid #D9CDB8; }
 .toggle-btn[aria-pressed="true"] { background: #3D2E1C; color: #fff; }
@@ -48,7 +48,7 @@ h3 { font-size: 11px; font-weight: 600; letter-spacing: .07em; color: #94733F; t
 .nutrition .sub th { padding-left: 14px; }
 .nutrition .sub th, .nutrition .sub td { color: #66796B; font-size: 14px; font-weight: 500; }
 .small { font-size: 12px; line-height: 1.5; color: #66796B; margin-top: 12px; }
-.tips { background: #FAF7F3; border-left: 3px solid #A07C4A; border-radius: 0 4px 4px 0; padding: 14px 16px; font-size: 14px; line-height: 1.55; color: #5C4A2C; }
+.tips { background: #FAF7F3; border-left: 3px solid #A07C4A; border-radius: 0 12px 12px 0; padding: 14px 16px; font-size: 14px; line-height: 1.55; color: #5C4A2C; }
 .tips strong { display: block; color: #3D2E1C; }
 
 /* Changelog */
