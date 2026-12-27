@@ -8,6 +8,7 @@ body { font-family: 'Inter', system-ui, sans-serif; background: #F6F8F3; color: 
 .header { background: #3D2E1C; padding: 28px 28px 24px; }
 .tag { font-size: 11px; font-weight: 600; letter-spacing: .08em; color: #C4A97F; text-transform: uppercase; margin-bottom: 10px; }
 h1 { font-family: 'Gabarito', system-ui, sans-serif; font-weight: 500; letter-spacing: .02em; font-size: 27px; line-height: 1.2; color: #fff; margin-bottom: 10px; }
+h1:last-child { margin-bottom: 0; }
 .desc { font-size: 14px; line-height: 1.55; color: #C4B49A; }
 
 /* Banana switch */
